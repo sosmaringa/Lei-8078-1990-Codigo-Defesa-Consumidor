@@ -2,6 +2,8 @@
 
 Lei nº 8.078, de 11 de setembro de 1990 (Dispõe sobre a proteção do consumidor e dá outras providências) — texto compilado, em áudio, em português, lida do início ao fim.
 
+Áudio produzido em 12 de dezembro de 2026.
+
 **Ouça online:** https://sosmaringa.github.io/Lei-8078-1990-Codigo-Defesa-Consumidor/
 
 ## O áudio
